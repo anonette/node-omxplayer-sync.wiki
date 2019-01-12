@@ -1,7 +1,6 @@
 Welcome to the node-omxplayer-sync wiki!
 
-### releases
-[v1](https://drive.google.com/open?id=1iFb-vpNz6RJLLsBUSQYDPE4gyzqxrf8k) - this one has all dependencies already installed. saves you an hour of compiling and d/l stuff. see the project [setup](https://github.com/anonette/node-omxplayer-sync/blob/master/README.md#setup) for whats on it. 
+[release v1](https://drive.google.com/open?id=1iFb-vpNz6RJLLsBUSQYDPE4gyzqxrf8k) - has all dependencies already installed. saves you an hour of compiling and d/l stuff. see the project [setup](https://github.com/anonette/node-omxplayer-sync/blob/master/README.md#setup) for what is on it. 
 
 #### to use
 write the provided image to an sdcard using [etcher](https://www.raspberrypi.org/documentation/installation/installing-images/) and insert to your raspiberry, it will take a few minutes for it to boot on first. 
