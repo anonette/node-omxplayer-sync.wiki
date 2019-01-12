@@ -12,7 +12,7 @@ write the provided image to an sdcard using [etcher](https://www.raspberrypi.org
   - there is also a project ssh key in ~/.ssh/authorized_keys. contact [me](yair99@gmail.com) for that one. then you can use `ssh pi@192.168.1.49 -i .ssh/anonette`, then you should [disable clear text password](https://www.raspberrypi.org/documentation/configuration/security.md).
 
 on initial run it will play the test **video.mp4** included. on all connected nodes
-change it to your own video file. use any ftp software that supports **sftp** (filezilla, winscp, etc.)
+change it to your own video file. use any ftp software that supports **sftp** (cyberduck, filezilla, winscp)
 
 #### monitor the service
 [find one of your raspberry nodes](https://learn.pimoroni.com/tutorial/raspberry-pi/finding-your-raspberry-pi) on the network and open it in a browser. for example http://192.168.1.49:8080
