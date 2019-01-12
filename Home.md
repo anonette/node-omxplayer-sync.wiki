@@ -9,7 +9,7 @@ write the provided image to an sdcard using [etcher](https://www.raspberrypi.org
 - image size is ~2G but will expand itself on first boot to fill the entire SD card size. 
 - to login use `pi/raspberry` user/password combo.  
   - `ssh pi@192.168.1.49` will get you in
-  - there is also a project ssh key in ~/.ssh/authorized_keys. contact [me](yair99@gmail.com) for that one. then you can use `
+  - there is also a project ssh key in ~/.ssh/authorized_keys. contact [me](yair99@gmail.com) for that one. then you can use `ssh pi@192.168.1.49 -i .ssh/anonette`, then you should [disable clear text password](https://www.raspberrypi.org/documentation/configuration/security.md).
 
 on initial run it will play the test **video.mp4** included. on all connected nodes
 change it to your own video file. use any ftp software that supports **sftp** (filezilla, winscp, etc.)
