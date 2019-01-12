@@ -1,21 +1,21 @@
 Welcome to the node-omxplayer-sync wiki!
 
-[here](https://drive.google.com/open?id=1iFb-vpNz6RJLLsBUSQYDPE4gyzqxrf8k) is an image of a working(...) multi-video raspberry pi image
+### releases
+[v1](https://drive.google.com/open?id=1iFb-vpNz6RJLLsBUSQYDPE4gyzqxrf8k) - this one has all dependencies already installed. saves you an hour of compiling and d/l stuff. see the project [setup](https://github.com/anonette/node-omxplayer-sync/blob/master/README.md#setup) for whats on it. 
 
-## to use
-write it to an sdcard using [etcher](https://www.raspberrypi.org/documentation/installation/installing-images/)
-
-a few notes about the image
+#### to use
+write the provided image to an sdcard using [etcher](https://www.raspberrypi.org/documentation/installation/installing-images/) and insert to your raspiberry, it will take a few minutes for it to boot on first. 
 
 - image size is ~2G but will expand itself on first boot to fill the entire SD card size. 
-- the default `pi\raspberry` user/password combo, but there is also an ssh key in ~/.ssh/authorized_keys. 
-- it is recommended to disable the clear_text password and use that one. 
-- change the hostname after you deploy the image on a fresh raspi. it is not necessary. 
+- to login use `pi/raspberry` user/password combo.  
+  - `ssh pi@192.168.1.49` will get you in
+  - there is also a project ssh key in ~/.ssh/authorized_keys. contact [me](yair99@gmail.com) for that one. then you can use `
 
-on initial run it will play the test **video.mp4** included.  
-change that to your own video file. use any ftp software that supports **sftp** (filezilla, winscp, etc.)
+on initial run it will play the test **video.mp4** included. on all connected nodes
+change it to your own video file. use any ftp software that supports **sftp** (filezilla, winscp, etc.)
 
-to monitor the service [find one of your raspberry nodes](https://learn.pimoroni.com/tutorial/raspberry-pi/finding-your-raspberry-pi) on the network and open it in a browser. for example http://192.168.1.49:8080
+#### monitor the service
+[find one of your raspberry nodes](https://learn.pimoroni.com/tutorial/raspberry-pi/finding-your-raspberry-pi) on the network and open it in a browser. for example http://192.168.1.49:8080
 
 
 
