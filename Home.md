@@ -7,12 +7,13 @@ Welcome to the node-omxplayer-sync wiki!
 - see the project [setup](https://github.com/anonette/node-omxplayer-sync/blob/master/README.md#setup) for what is on it. 
 
 #### deploy
-write the provided image to an sdcard using [etcher](https://www.raspberrypi.org/documentation/installation/installing-images/) and insert to your raspberry, it will take a few minutes for it to boot on first. 
-
-- image size is ~2G but will expand itself on first boot to fill the entire SD card size. 
-- to login use `pi/raspberry` user/password combo.  
-  - `ssh pi@192.168.1.49` will get you in
-  - there is also a project ssh key in ~/.ssh/authorized_keys. contact [me](yair99@gmail.com) for that one. then you can use `ssh pi@192.168.1.49 -i .ssh/anonette`, then you should [disable](https://www.raspberrypi.org/documentation/configuration/security.md) clear text password.
+ * write the provided image to an sdcard using [etcher](https://www.raspberrypi.org/documentation/installation/installing-images/) 
+ * insert to your raspberry
+   * it will take a few minutes for it to boot on first. 
+   * image size is ~2G but will expand itself on first boot to fill the entire SD card size. 
+ * to login use `pi/raspberry` user/password combo.  
+   - `ssh pi@192.168.1.49` will get you in
+   - there is also a project ssh key in ~/.ssh/authorized_keys. contact [me](yair99@gmail.com) for that one. then you can use `ssh pi@192.168.1.49 -i .ssh/anonette`, then you should [disable](https://www.raspberrypi.org/documentation/configuration/security.md) clear text password.
 
 #### run
 the nodes are configured to auto-run on boot.  
